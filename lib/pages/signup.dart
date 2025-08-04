@@ -82,7 +82,7 @@ class Signup extends StatelessWidget {
                             style: ButtonStyle(
                               backgroundColor: MaterialStateProperty.all(Colors.purple),
                               padding: MaterialStateProperty.all(
-                                  EdgeInsets.symmetric(horizontal: 106, vertical: 10)),
+                                  EdgeInsets.symmetric(horizontal: 88, vertical: 10)),
                               shape: MaterialStateProperty.all(RoundedRectangleBorder(
                                   borderRadius: BorderRadius.circular(27))),
                             ),
@@ -130,44 +130,59 @@ class Signup extends StatelessWidget {
                               mainAxisAlignment: MainAxisAlignment.center,
                               children: [
 
-                                Container(
+                                GestureDetector(
+                                  onTap:(){
 
-                                  padding: EdgeInsets.all(13),
-                                  decoration: BoxDecoration(
-                                      shape: BoxShape.circle,
-                                      border: Border.all(color: Colors.purple , width: 1 )
-                                  ),
-                                  child: SvgPicture.asset(
-                                    "assets/icons/facebook.svg",
-                                    color: Colors.purpleAccent[400],
-                                    height: 21,
+                                  } ,
+                                  child: Container(
+                                  
+                                    padding: EdgeInsets.all(13),
+                                    decoration: BoxDecoration(
+                                        shape: BoxShape.circle,
+                                        border: Border.all(color: Colors.purple , width: 1 )
+                                    ),
+                                    child: SvgPicture.asset(
+                                      "assets/icons/facebook.svg",
+                                      color: Colors.purpleAccent[400],
+                                      height: 21,
+                                    ),
                                   ),
                                 ),
                                 SizedBox(width: 22,),
-                                Container(
-                                  padding: EdgeInsets.all(13),
-                                  decoration: BoxDecoration(
-                                      shape: BoxShape.circle,
-                                      border: Border.all(color: Colors.purple , width: 1 )
-                                  ),
-                                  child: SvgPicture.asset(
-                                    "assets/icons/google-plus.svg",
-                                    color: Colors.purpleAccent[400],
-                                    height: 21,
+                                GestureDetector(
+                                  onTap:(){
+
+                                  } ,
+                                  child: Container(
+                                    padding: EdgeInsets.all(13),
+                                    decoration: BoxDecoration(
+                                        shape: BoxShape.circle,
+                                        border: Border.all(color: Colors.purple , width: 1 )
+                                    ),
+                                    child: SvgPicture.asset(
+                                      "assets/icons/google-plus.svg",
+                                      color: Colors.purpleAccent[400],
+                                      height: 21,
+                                    ),
                                   ),
                                 ),
                                 SizedBox(width: 22,),
 
-                                Container(
-                                  padding: EdgeInsets.all(13),
-                                  decoration: BoxDecoration(
-                                      shape: BoxShape.circle,
-                                      border: Border.all(color: Colors.purple , width: 1 )
-                                  ),
-                                  child: SvgPicture.asset(
-                                    "assets/icons/twitter.svg",
-                                    color: Colors.purpleAccent[400],
-                                    height: 21,
+                                GestureDetector(
+                                  onTap:(){
+
+                                  } ,
+                                  child: Container(
+                                    padding: EdgeInsets.all(13),
+                                    decoration: BoxDecoration(
+                                        shape: BoxShape.circle,
+                                        border: Border.all(color: Colors.purple , width: 1 )
+                                    ),
+                                    child: SvgPicture.asset(
+                                      "assets/icons/twitter.svg",
+                                      color: Colors.purpleAccent[400],
+                                      height: 21,
+                                    ),
                                   ),
                                 ),
 

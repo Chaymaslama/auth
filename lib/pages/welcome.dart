@@ -28,7 +28,7 @@ class Welcome extends StatelessWidget {
                     ),
                     SvgPicture.asset("assets/icons/chat.svg",width: 288,),
                     SizedBox(
-                      height: 35,
+                      height: 65,
                     ),
                     ElevatedButton(
                       onPressed: () {
@@ -42,11 +42,13 @@ class Welcome extends StatelessWidget {
                         shape: MaterialStateProperty.all(RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(27))),
                       ),
+
                       child: Text(
                         "login",
                         style: TextStyle(fontSize: 24 , color: Colors.white),
 
                       ),
+
                     ),
                     SizedBox(
                       height: 35,
