@@ -20,9 +20,12 @@ class Welcome extends StatelessWidget {
 
                   children: [
                     SizedBox(
-                      height: 35,
+                      height: 45,
                     ),
                     Text("Welcome",style: TextStyle(fontSize: 33 ,fontFamily: "myfont"),),
+                    SizedBox(
+                      height: 45,
+                    ),
                     SvgPicture.asset("assets/icons/chat.svg",width: 288,),
                     SizedBox(
                       height: 35,
